@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog_cadastrar.js"defer></script>
+    <title>Cadastro de Maquinário</title>
+</head>
+<body>
+    <h1>Sistema de Cadastro de Maquinário</h1>
+    <br>
+    <form>
+        <label for="nome">Nome do Maquinário: </label><br>
+        <input type="text" id="nome"><br><br>
+        
+        <label for="marca">Marca do Maquinário: </label><br>
+        <input type="text" id="marca"><br><br>
+        
+        <label for="porte">Porte do Maquinário: </label><br>
+        <select id="porte">
+            <option value="pequeno">Pequeno</option>
+            <option value="medio">Médio</option>
+            <option value="grande">Grande</option>
+        </select><br><br>
+
+        <label for="ano_fab">Ano de fabricação do Maquinário: </label><br>
+        <input type="text" id="ano_fab"><br><br>
+
+        <label for="preco_custo">Preço de custo do  Maquinário: </label><br>
+        <input type="text" id="preco_custo"><br><br>
+
+        <button id="btn_cadastrar">Cadastrar</button><br><br>
+    </form>
+    <div id="resposta"></div>
+</body>
+</html>
